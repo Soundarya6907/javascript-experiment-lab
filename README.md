@@ -1,7 +1,10 @@
-
 # Student Record Explorer
 
 ## JavaScript Experiment Lab
+
+🌐 **Live Demo:** [Open Student Record Explorer](https://soundarya6907.github.io/javascript-experiment-lab/)
+
+📂 **GitHub Repository:** [View Source Code](https://github.com/Soundarya6907/javascript-experiment-lab)
 
 A browser-based student record management application developed using HTML, CSS and JavaScript.
 
@@ -35,23 +38,29 @@ To demonstrate JavaScript functions, arrays, strings, objects and file handling 
 ## JavaScript Concepts Demonstrated
 
 ### 1. Functions
+
 Reusable functions for grade calculation, average calculation, displaying records and updating statistics.
 
 ### 2. Arrays
+
 Uses push(), map(), filter(), forEach() and reduce() to manipulate student records.
 
 ### 3. Strings
+
 Uses trim(), toLowerCase() and includes() for input processing and searching.
 
 ### 4. Objects
+
 Stores student information using JavaScript objects with ID, name, subject and mark properties.
 
 ### 5. File Handling
+
 Uses JSON.stringify(), JSON.parse(), File API and Blob to import and export student records.
 
 ## Project Structure
 
 javascript-experiment-lab/
+
 - index.html
 - style.css
 - script.js
@@ -68,13 +77,9 @@ No server, database or external libraries are required.
 
 ## Deployment
 
-The application can be published using GitHub Pages.
+The application is deployed using GitHub Pages.
 
-1. Open repository Settings.
-2. Select Pages.
-3. Choose Deploy from a branch.
-4. Select main and /(root).
-5. Save and wait for deployment.
+**Live Website:** https://soundarya6907.github.io/javascript-experiment-lab/
 
 ## Conclusion
 
