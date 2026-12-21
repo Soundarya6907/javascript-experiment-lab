@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JavaScript Experiment Lab - Student Record Explorer">
+    <title>Student Record Explorer | JavaScript Lab</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">JS</div>
+            <div>
+                <h1>Student Record Explorer</h1>
+                <p>JavaScript Experiment Lab</p>
+            </div>
+        </div>
+
+        <span class="status-badge">● System Ready</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">JAVASCRIPT PRACTICAL PROJECT</p>
+                <h2>Student Records Dashboard</h2>
+                <p>Manage student information, analyse marks and handle JSON files.</p>
+            </div>
+        </section>
+
+        <!-- SUMMARY CARDS -->
+
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <span>Total Students</span>
+                <h3 id="totalStudents">0</h3>
+                <p>Registered records</p>
+            </article>
+
+            <article class="stat-card">
+                <span>Average Mark</span>
+                <h3 id="averageMark">0</h3>
+                <p>Overall performance</p>
+            </article>
+
+            <article class="stat-card">
+                <span>Highest Mark</span>
+                <h3 id="highestMark">0</h3>
+                <p>Top performance</p>
+            </article>
+
+        </section>
+
+        <!-- ADD STUDENT -->
+
+        <section class="panel">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Add Student</h2>
+                    <p>Enter student information below.</p>
+                </div>
+            </div>
+
+            <form id="studentForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="studentName">Student Name</label>
+                        <input
+                            type="text"
+                            id="studentName"
+                            placeholder="Enter student name"
+                            required
+                            maxlength="60"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentSubject">Subject</label>
+                        <input
+                            type="text"
+                            id="studentSubject"
+                            placeholder="Enter subject"
+                            required
+                            maxlength="60"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="studentMark">Mark (0–100)</label>
+                        <input
+                            type="number"
+                            id="studentMark"
+                            placeholder="Enter mark"
+                            min="0"
+                            max="100"
+                            step="1"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    + Add Student
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- STUDENT RECORDS -->
+
+        <section class="panel">
+
+            <div class="section-heading records-heading">
+                <div>
+                    <h2>Student Records</h2>
+                    <p>Search and manage student information.</p>
+                </div>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search name or subject..."
+                >
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Student Name</th>
+                            <th>Subject</th>
+                            <th>Mark</th>
+                            <th>Grade</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTableBody">
+                        <!-- JavaScript inserts records here -->
+                    </tbody>
+                </table>
+
+            </div>
+
+            <p id="emptyMessage" class="empty-message">
+                No student records found.
+            </p>
+
+        </section>
+
+        <!-- FILE HANDLING -->
+
+        <section class="panel">
+
+            <div class="section-heading">
+                <div>
+                    <h2>JSON File Management</h2>
+                    <p>Import and export student records.</p>
+                </div>
+            </div>
+
+            <div class="file-actions">
+
+                <button id="exportBtn" class="secondary-btn">
+                    ↓ Export JSON
+                </button>
+
+                <label for="importFile" class="secondary-btn file-label">
+                    ↑ Import JSON
+                </label>
+
+                <input
+                    type="file"
+                    id="importFile"
+                    accept=".json,application/json"
+                    hidden
+                >
+
+                <button id="resetBtn" class="danger-btn">
+                    Reset Sample Data
+                </button>
+
+            </div>
+
+            <p id="message" class="message" aria-live="polite"></p>
+
+        </section>
+
+        <footer>
+            <p>JavaScript Experiment Lab | Student Record Explorer</p>
+            <p>Functions • Arrays • Strings • Objects • File Handling</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
